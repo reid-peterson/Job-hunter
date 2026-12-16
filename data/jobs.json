@@ -1,5 +1,25 @@
 [
   {
+    "id": "sr_744000167446691",
+    "title": "Business Intelligence Developer / Consultant",
+    "company": "necsws",
+    "ats": "smartrecruiters",
+    "location": "Remote, United Kingdom, gb",
+    "remote": 1,
+    "apply_url": "https://careers.smartrecruiters.com/necsws/744000167446691",
+    "date_found": "2026-12-16"
+  },
+  {
+    "id": "sr_744000167405929",
+    "title": "Microbiology Analyst ",
+    "company": "eurofins",
+    "ats": "smartrecruiters",
+    "location": "Livingston, gb",
+    "remote": 0,
+    "apply_url": "https://careers.smartrecruiters.com/eurofins/744000167405929",
+    "date_found": "2026-12-16"
+  },
+  {
     "id": "sr_744000167253503",
     "title": "Data Review Specialist",
     "company": "eurofins",
@@ -40,6 +60,16 @@
     "date_found": "2026-12-16"
   },
   {
+    "id": "sr_3743990017475686",
+    "title": "Brand Finance Analyst (Temporary - 12 months)",
+    "company": "abbvie",
+    "ats": "smartrecruiters",
+    "location": "Roma, it",
+    "remote": 0,
+    "apply_url": "https://careers.smartrecruiters.com/abbvie/3743990017475686",
+    "date_found": "2026-12-16"
+  },
+  {
     "id": "sr_3743990017454226",
     "title": "Supervisor, Material Master Data",
     "company": "abbvie",
@@ -57,6 +87,16 @@
     "location": "Heredia, cr",
     "remote": 0,
     "apply_url": "https://careers.smartrecruiters.com/abbvie/3743990017453891",
+    "date_found": "2026-12-16"
+  },
+  {
+    "id": "gh_5329241007",
+    "title": "Data Scientist 822",
+    "company": "freedomconsulting",
+    "ats": "greenhouse",
+    "location": "St. Louis, MO",
+    "remote": 0,
+    "apply_url": "https://job-boards.greenhouse.io/freedomconsulting/jobs/5329241007",
     "date_found": "2026-12-16"
   },
   {
