@@ -1,5 +1,115 @@
 [
   {
+    "id": "sr_744000168552048",
+    "title": "QC Analyst",
+    "company": "eurofins",
+    "ats": "smartrecruiters",
+    "location": "Dunboyne, ie",
+    "remote": 0,
+    "apply_url": "https://careers.smartrecruiters.com/eurofins/744000168552048",
+    "date_found": "2026-12-22"
+  },
+  {
+    "id": "sr_744000168551928",
+    "title": "Microbiology Analyst",
+    "company": "eurofins",
+    "ats": "smartrecruiters",
+    "location": "Dublin, ie",
+    "remote": 0,
+    "apply_url": "https://careers.smartrecruiters.com/eurofins/744000168551928",
+    "date_found": "2026-12-22"
+  },
+  {
+    "id": "sr_744000168549971",
+    "title": "QC Environmental Monitoring Analyst",
+    "company": "eurofins",
+    "ats": "smartrecruiters",
+    "location": "Limerick, ie",
+    "remote": 0,
+    "apply_url": "https://careers.smartrecruiters.com/eurofins/744000168549971",
+    "date_found": "2026-12-22"
+  },
+  {
+    "id": "sr_744000168546848",
+    "title": "Cell Core Analyst",
+    "company": "eurofins",
+    "ats": "smartrecruiters",
+    "location": "Rensselaer, us",
+    "remote": 0,
+    "apply_url": "https://careers.smartrecruiters.com/eurofins/744000168546848",
+    "date_found": "2026-12-22"
+  },
+  {
+    "id": "sr_744000168338389",
+    "title": "Laboratory Analyst I, Eurofins Environment Testing - Lima, OH",
+    "company": "eurofins",
+    "ats": "smartrecruiters",
+    "location": "Lima, us",
+    "remote": 0,
+    "apply_url": "https://careers.smartrecruiters.com/eurofins/744000168338389",
+    "date_found": "2026-12-22"
+  },
+  {
+    "id": "sr_744000168321040",
+    "title": "Laboratory Analyst (PLM) - Eurofins Built Environment Testing East - Atlanta, GA",
+    "company": "eurofins",
+    "ats": "smartrecruiters",
+    "location": "Atlanta, us",
+    "remote": 0,
+    "apply_url": "https://careers.smartrecruiters.com/eurofins/744000168321040",
+    "date_found": "2026-12-22"
+  },
+  {
+    "id": "sr_3743990017584276",
+    "title": "Data Management Specialist, People Experience (French / Italian Speaking)",
+    "company": "abbvie",
+    "ats": "smartrecruiters",
+    "location": "Krak\u00f3w, pl",
+    "remote": 0,
+    "apply_url": "https://careers.smartrecruiters.com/abbvie/3743990017584276",
+    "date_found": "2026-12-22"
+  },
+  {
+    "id": "sr_3743990017579585",
+    "title": "Labormitarbeiter/ Analyst I-II Qualit\u00e4tskontrolle (all genders) \u2013 befristet auf 2 Jahre, Vollzeit",
+    "company": "abbvie",
+    "ats": "smartrecruiters",
+    "location": "Ludwigshafen, de",
+    "remote": 1,
+    "apply_url": "https://careers.smartrecruiters.com/abbvie/3743990017579585",
+    "date_found": "2026-12-22"
+  },
+  {
+    "id": "sr_3743990017579395",
+    "title": "Commercial Excellence Analyst DACH (all genders) (Vollzeit, 18 Monate befristet)",
+    "company": "abbvie",
+    "ats": "smartrecruiters",
+    "location": "Wiesbaden, de",
+    "remote": 0,
+    "apply_url": "https://careers.smartrecruiters.com/abbvie/3743990017579395",
+    "date_found": "2026-12-22"
+  },
+  {
+    "id": "sr_3743990017579365",
+    "title": "Commercial Excellence Analyst DACH (all genders) (Vollzeit, 18 Monate befristet)",
+    "company": "abbvie",
+    "ats": "smartrecruiters",
+    "location": "Wiesbaden, de",
+    "remote": 0,
+    "apply_url": "https://careers.smartrecruiters.com/abbvie/3743990017579365",
+    "date_found": "2026-12-22"
+  },
+  {
+    "id": "sr_3743990017572346",
+    "title": "Data Scientist (Computer Vision & Machine Learning)",
+    "company": "abbvie",
+    "ats": "smartrecruiters",
+    "location": "Irvine, us",
+    "remote": 0,
+    "apply_url": "https://careers.smartrecruiters.com/abbvie/3743990017572346",
+    "date_found": "2026-12-22"
+  },
+  {
     "id": "sr_744000168249932",
     "title": "Laboratory Analyst I (Wet Chemistry) - Eurofins Drinking Water & Wastewater Southeast - Orlando (Altamonte Springs) FL",
     "company": "eurofins",
